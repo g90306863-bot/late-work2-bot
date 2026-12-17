@@ -1,7 +1,10 @@
+"""One line, the funniest excuse for being late to work; writes entry.txt to MAKEFUN_OUTPUT_DIR or /output."""
+
 import os
 from pathlib import Path
 
 
+# The one-line excuse submitted to the make.fun entry.
 ENTRY = "The lobby kiosk asked if I was arriving or leaving. I tapped 'leaving' and spent ten minutes proving I was at work."
 
 
